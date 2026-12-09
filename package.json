@@ -33,5 +33,11 @@
   "bugs": {
     "url": "https://github.com/EddyVerbruggen/Calendar-PhoneGap-Plugin/issues"
   },
-  "homepage": "https://github.com/EddyVerbruggen/Calendar-PhoneGap-Plugin#readme"
+  "homepage": "https://github.com/EddyVerbruggen/Calendar-PhoneGap-Plugin#readme",
+  "devDependencies": {
+    "@wrtools/license-checker": "^1.2.0"
+  },
+  "scripts": {
+    "prepack": "npx wr-license-checker"
+  }
 }
